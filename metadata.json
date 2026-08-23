@@ -1,0 +1,6 @@
+{
+  "name": "SailorsTalk - Merchant Navy Community",
+  "description": "A community platform for merchant ship sailors to discuss problems, share life aboard, upload photos, and seek guidance with seamless zero-signup posting and a powerful admin moderation suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

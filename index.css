@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+}
